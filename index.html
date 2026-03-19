@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Alphabet Tracing</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@700&family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Dynamic floating background -->
+  <div class="bubbles">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <div class="app-container">
+    <header>
+      <h1 class="bounce-text" aria-label="Alphabet Tracing!">
+        <span aria-hidden="true">A</span><span aria-hidden="true">l</span><span aria-hidden="true">p</span><span aria-hidden="true">h</span><span aria-hidden="true">a</span><span aria-hidden="true">b</span><span aria-hidden="true">e</span><span aria-hidden="true">t</span> 
+        <span aria-hidden="true">T</span><span aria-hidden="true">r</span><span aria-hidden="true">a</span><span aria-hidden="true">c</span><span aria-hidden="true">i</span><span aria-hidden="true">n</span><span aria-hidden="true">g</span><span aria-hidden="true">!</span>
+      </h1>
+      <div class="progress-wrapper">
+        <div class="progress-bar-container">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span id="progress-text" class="progress-text">0 / 26</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="canvas-container">
+        <canvas id="tracing-canvas" width="400" height="400"></canvas>
+        <div id="success-overlay" class="hidden">
+          <div class="stars">
+            <span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <h2 id="success-message">Great job!</h2>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="btn-prev" class="btn btn-nav" aria-label="Previous Letter">◀ Prev</button>
+        <button id="btn-clear" class="btn btn-action" aria-label="Clear Canvas">Clear ✨</button>
+        <button id="btn-next" class="btn btn-nav" aria-label="Next Letter">Next ▶</button>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
